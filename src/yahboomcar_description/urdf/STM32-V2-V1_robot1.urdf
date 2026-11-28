@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-1-g15f4949  Build Version: 1.6.7594.29634
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="STM32-V2-V1">
+  <link
+    name="robot1/base_link">
+    <inertial>
+      <origin
+        xyz="0.00192307327839142 0.000501949810846121 0.0484593354002855"
+        rpy="0 0 0" />
+      <mass
+        value="0.310378730787665" />
+      <inertia
+        ixx="0.000163083342089287"
+        ixy="-1.69941998317735E-07"
+        ixz="-1.34826644634636E-07"
+        iyy="9.03265342034757E-05"
+        iyz="-1.10451361772956E-07"
+        izz="0.000222531354148277" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://yahboomcar_description/meshes/base_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.35 0.35 0.35 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://yahboomcar_description/meshes/base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link
+    name="robot1/RWheel_Link">
+    <inertial>
+      <origin
+        xyz="-7.01586313839632E-05 2.36408023752827E-05 0.020662112756469"
+        rpy="0 0 0" />
+      <mass
+        value="0.0586429819245853" />
+      <inertia
+        ixx="2.30450542160598E-05"
+        ixy="1.51746238628924E-10"
+        ixz="-3.38516692807764E-13"
+        iyy="2.30454418604546E-05"
+        iyz="1.62258203290037E-13"
+        izz="4.10136614380478E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://yahboomcar_description/meshes/RWheel_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.55 0.55 0.55 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://yahboomcar_description/meshes/RWheel_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="robot1/RWheel_Joint"
+    type="continuous">
+    <origin
+      xyz="0 -0.064 0"
+      rpy="-1.5708 0 3.1416" />
+    <parent
+      link="robot1/base_link" />
+    <child
+      link="robot1/RWheel_Link" />
+    <axis
+      xyz="0 0 -1" />
+  </joint>
+  <link
+    name="robot1/LWheel_Link">
+    <inertial>
+      <origin
+        xyz="7.15288358376486E-05 1.90166807518405E-05 0.0206621127565074"
+        rpy="0 0 0" />
+      <mass
+        value="0.0586429819244516" />
+      <inertia
+        ixx="2.30450295086075E-05"
+        ixy="-1.21437188655217E-10"
+        ixz="-3.79280835276232E-13"
+        iyy="2.30454665679065E-05"
+        iyz="-1.77655810674022E-13"
+        izz="4.10136614380474E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://yahboomcar_description/meshes/LWheel_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.55 0.55 0.55 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://yahboomcar_description/meshes/LWheel_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="robot1/LWheel_Joint"
+    type="continuous">
+    <origin
+      xyz="0 0.064 0"
+      rpy="-1.5708 0 0" />
+    <parent
+      link="robot1/base_link" />
+    <child
+      link="robot1/LWheel_Link" />
+    <axis
+      xyz="0 0 -1" />
+  </joint>
+  <link
+    name="robot1/Camera_Link">
+    <inertial>
+      <origin
+        xyz="0.0237939608894814 -0.00604094968678135 -0.000354987365072557"
+        rpy="0 0 0" />
+      <mass
+        value="0.0148814712553841" />
+      <inertia
+        ixx="2.58332093274823E-06"
+        ixy="-3.28268126125952E-08"
+        ixz="-8.81706889210657E-09"
+        iyy="3.64241351092798E-06"
+        iyz="1.09446049153129E-09"
+        izz="1.22892839873897E-06" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://yahboomcar_description/meshes/Camera_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.5 0.5 0.5 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://yahboomcar_description/meshes/Camera_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="robot1/Camera_Joint"
+    type="revolute">
+    <origin
+      xyz="0.055721 0 0.024677"
+      rpy="1.5708 -1.5708 0" />
+    <parent
+      link="robot1/base_link" />
+    <child
+      link="robot1/Camera_Link" />
+    <axis
+      xyz="0 0 -1" />
+    <limit
+      lower="0"
+      upper="1.63"
+      effort="10"
+      velocity="1.0" />
+  </joint>
+</robot>

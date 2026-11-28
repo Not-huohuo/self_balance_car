@@ -1,0 +1,7 @@
+/build/
+/install/
+/log/
+*.dat
+__pycache__/
+*.pyc
+.DS_Store
